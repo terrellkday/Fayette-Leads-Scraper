@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-22T07:11:32.960779-05:00",
+  "fetched_at": "2026-12-23T07:12:11.814991-05:00",
   "source": "Fayette County GA Public Records",
   "date_range": {
-    "start": "2026-12-19",
-    "end": "2026-12-22"
+    "start": "2026-12-20",
+    "end": "2026-12-23"
   },
   "run_window": {
-    "start": "2026-12-19",
-    "end": "2026-12-22"
+    "start": "2026-12-20",
+    "end": "2026-12-23"
   },
   "archive_range": {
     "start": "2026-10-02",
@@ -94,7 +94,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-22",
+      "last_verified": "2026-12-23",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -136,7 +136,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-22",
+      "last_verified": "2026-12-23",
       "flags": [
         "Pre-foreclosure",
         "New this week"
